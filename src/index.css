@@ -1,0 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Anek+Tamil:wght@100..800&family=Baloo+Thambi+2:wght@400..800&family=Coiny&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Outfit:wght@100..900&display=swap");
+@import "tailwindcss";
+
+@theme {
+    --color-tea-dust: #211710;
+    --color-milk: #F2E6CE;
+    --color-chai: #B86B32;
+    --color-gold: #D9AE42;
+    --color-brick: #842D24;
+
+    --font-hero: "Coiny", sans-serif;
+    --font-body: "Outfit", "Baloo Thambi 2", sans-serif;
+    --font-sub: "Nunito", "Anek Tamil", sans-serif;
+}
