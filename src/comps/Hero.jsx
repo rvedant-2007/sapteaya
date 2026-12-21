@@ -104,7 +104,7 @@ export function Hero() {
                 stroke-width="2"
                 stroke-linecap="round"
                 stroke-linejoin="round"
-                className="cup-animate lucide lucide-coffee preview-icon absolute left-8 md:left-14 bottom-[30vh] size-18 rotate-8"
+                className="cup-animate lucide lucide-coffee preview-icon absolute left-4 md:left-14 bottom-[30vh] size-18 rotate-8"
             >
                 <path d="M10 2v2" />
                 <path d="M14 2v2" />
