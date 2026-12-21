@@ -90,7 +90,12 @@ export function Hero() {
                 />
             </div>
 
-            <p className="font-sub my-2">SCROLL பண்ணுங்க.</p>
+            <div className= "flex flex-col gap-2 items-center text-center my-2">
+                <p className="font-sub">
+                    A fictional tea shop. A real design experiment.
+                </p>
+                <p className="font-sub">SCROLL பண்ணுங்க.</p>
+            </div>
 
             {/* TEA CUP */}
 
