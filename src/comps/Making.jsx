@@ -5,6 +5,8 @@ gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 import { useRef } from "react";
 
+import { Emotion } from "./Emotion";
+
 export function Making() {
     const cont = useRef(null);
 
@@ -68,6 +70,18 @@ export function Making() {
                 width: "100vw",
                 ease: "power2.inOut",
             });
+            // BRINGING IN SEC-03
+            t1.from(".sec-03", {
+                opacity: 0,
+                duration: 0.6,
+            });
+            // BRINGING IN SEC-03-TEXT
+            t1.from(".sec-03-text", {
+                opacity: 0,
+                y: 20,
+                duration: 0.7,
+                stagger: 0.1,
+            }, "<");
         },
         { scope: cont },
     );
@@ -160,6 +174,7 @@ export function Making() {
                     </div>
                 </div>
             </div>
+            <Emotion />
         </section>
     );
 }
