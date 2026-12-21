@@ -33,7 +33,7 @@ export function Footer() {
                     சாப்TEAயா? இல்லனா வந்து சாப்பிடு.
                 </h1>
                 <button
-                    className="slide-up rounded-full bg-chai px-4 py-2 font-semibold cursor-pointer border-2 border-transparent hover:bg-transparent hover:border-tea-dust transition-all duration-300"
+                    className="rounded-full bg-chai px-4 py-2 font-semibold cursor-pointer border-2 border-transparent hover:bg-transparent hover:border-tea-dust transition-all duration-300"
                     onClick={() => toLink()}
                 >
                     Find our கடை ↗
