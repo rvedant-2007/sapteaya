@@ -90,7 +90,7 @@ export function Hero() {
                 />
             </div>
 
-            <p className="font-sub my-2">SCROLL TO SIP</p>
+            <p className="font-sub my-2">SCROLL பண்ணுங்க.</p>
 
             {/* TEA CUP */}
 
