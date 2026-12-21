@@ -14,12 +14,12 @@ export function Making() {
                 scrollTrigger: {
                     trigger: cont.current,
                     start: "top top",
-                    end: "+=100%",
+                    end: "+=200%",
                     scrub: 0.8,
                     pin: true,
                 },
             });
-
+            // ANIMATE INITIAL TEXTS
             gsap.from(".text-sec-01", {
                 opacity: 0,
                 y: 20,
@@ -30,25 +30,43 @@ export function Making() {
                     start: "top 80%",
                 },
             });
-
+            // FADE OUT SEC-01
             t1.to(".sec-01", {
                 opacity: 0,
                 y: -20,
             });
+            // BRING IN SEC-02
             t1.from(
                 ".sec-02",
                 {
                     opacity: 0,
                     y: 20,
                     rotationZ: -2,
+                    ease: "power2.inOut",
                 },
                 "-=0.3",
             );
+            // BRING IN CARDS
             gsap.utils.toArray(".card-sec-02").forEach((el) => {
                 t1.from(el, {
                     opacity: 0,
                     scale: 1.1,
+                    ease: "power2.inOut",
                 });
+            });
+            // FADE OUT CARDS
+            gsap.utils.toArray(".card-sec-02").forEach((el) => {
+                t1.to(el, {
+                    opacity: 0,
+                    scale: 0.9,
+                    ease: "power2.inOut",
+                });
+            });
+            // SCALE SEC-02
+            t1.to(".sec-02", {
+                height: "100vh",
+                width: "100vw",
+                ease: "power2.inOut",
             });
         },
         { scope: cont },
