@@ -106,7 +106,7 @@ export function Making() {
                     Good milk. Strong tea. A master's touch.
                 </p>
             </div>
-            <div className="sec-02 absolute h-[90vh] w-[90vw] bg-gold font-body flex flex-col gap-8 items-center justify-center z-10">
+            <div className="sec-02 absolute h-[90vh] w-[90vw] bg-gold font-body flex flex-col gap-8 p-0 md:p-[12vh] items-center justify-center z-10">
                 <div className="card-sec-02 font-body text-brick text-bold font-bold">
                     <p>The Art of a Tea.</p>
                 </div>
