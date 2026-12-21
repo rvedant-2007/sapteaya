@@ -27,14 +27,14 @@ export function Philosophy() {
             className="h-screen w-full flex flex-col xl:flex-row items-center gap-20 z-10 justify-center relative bg-gold text-shadow-tea-dust overflow-hidden"
         >
             <span className="flex flex-col items-center gap-6">
-                <span className="font-hero flex flex-col gap-2 items-center text-center text-7xl">
+                <span className="font-hero flex flex-col gap-2 items-center text-center text-4xl md:text-7xl">
                     <span className="slide-up flex gap-4">
                         <h1>Rs.</h1>
                         <h1 className="text-brick">10</h1>
                     </span>
                     <h1 className="slide-up">SINCE FOREVER.</h1>
                 </span>
-                <span className="slide-up font-body text-3xl">
+                <span className="slide-up text-center font-body text-xl md:text-3xl">
                     <h1>GOOD THINGS DON'T HAVE TO BE EXPENSIVE.</h1>
                 </span>
             </span>
