@@ -19,7 +19,7 @@ export function Philosophy() {
                 start: "top 80%",
             },
         });
-    });
+    }, {scope: cont});
 
     return (
         <section
