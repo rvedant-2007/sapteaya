@@ -110,7 +110,7 @@ export function Making() {
                 <div className="card-sec-02 font-body text-brick text-bold font-bold">
                     <p>The Art of a Tea.</p>
                 </div>
-                <div className="flex flex-col xl:flex-row gap-24 items-center justify-center">
+                <div className="flex flex-col xl:flex-row gap-18 md:gap-24 items-center justify-center">
                     <div className="card-sec-02 h-48 w-48 p-4 bg-brick text-milk flex flex-col gap-6 items-center justify-center rounded-lg">
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
