@@ -65,7 +65,7 @@ export function Hero() {
     return (
         <section
             ref={cont}
-            className="h-screen w-full relative overflow-hidden bg-tea-dust text-milk flex flex-col items-center justify-center"
+            className="h-screen pb-12 xl:pb-0 w-full relative overflow-hidden bg-tea-dust text-milk flex flex-col items-center justify-center"
         >
             <div className="relative h-full w-full flex flex-col gap-2 mt-68 xl:mt-12 items-center justify-center">
                 <span className="hero-text font-hero text-5xl md:text-7xl xl:text-9xl flex items-center justify-center text-center">
