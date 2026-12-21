@@ -1,6 +1,6 @@
 export function Emotion() {
     return (
-        <section className="sec-03 absolute inset-0 h-screen w-full bg-transparent flex flex-col xl:flex-row gap-12 items-center justify-center text-tea-dust z-30">
+        <section className="sec-03 absolute inset-0 h-screen w-full bg-transparent flex flex-col xl:flex-row gap-12 items-center justify-center text-tea-dust z-30 overflow-hidden">
             <div>
                 <img
                     src="/img/tea_hero (1).png"
